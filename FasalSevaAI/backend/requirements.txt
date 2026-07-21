@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+joblib
+xgboost==1.7.6
+scikit-learn==1.3.2
+groq
+requests
+python-dotenv
+numpy
+PyJWT
